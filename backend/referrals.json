@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Karthik",
+    "referrals_no": 2010,
+    "unique_ids": 1234
+  },
+  {
+    "id": 2,
+    "name": "Karthik",
+    "referrals_no": 2010,
+    "unique_ids": 1235
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "referrals_no": 3055,
+    "unique_ids": 1236
+  },
+  {
+    "id": 4,
+    "name": "Rahul",
+    "referrals_no": 4012,
+    "unique_ids": 1237
+  },
+  {
+    "id": 5,
+    "name": "Karthik",
+    "referrals_no": 2010,
+    "unique_ids": 1238
+  },
+  {
+    "id": 6,
+    "name": "Priya",
+    "referrals_no": 3055,
+    "unique_ids": 1239
+  },
+  {
+    "id": 7,
+    "name": "Rahul",
+    "referrals_no": 4012,
+    "unique_ids": 1240
+  },
+  {
+    "id": 8,
+    "name": "Siva",
+    "referrals_no": 5099,
+    "unique_ids": 1241
+  },
+  {
+    "id": 9,
+    "name": "Rahul",
+    "referrals_no": 4012,
+    "unique_ids": 1242
+  },
+  {
+    "id": 10,
+    "name": "Rahul",
+    "referrals_no": 4012,
+    "unique_ids": 1243
+  },
+  {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OCwiZW1haWwiOiJqYXlhdmlnbmVzaDI2MDVAZ21haWwuY29tIiwiaWF0IjoxNzY0MDcyOTYwLCJleHAiOjE3NjQxMzc3NjB9.ypIt-aBIskuZCLSgHBeAt5WCog06U5ZAQzhlWjYuxiQ",
+    "id": 11
+  }
+]
